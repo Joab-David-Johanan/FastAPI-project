@@ -11,5 +11,8 @@ def hello():
 @app.get("/about")
 def about():
     return {
-        "FastAPI": "It is a web framework that helps build applications quickly using python"
+        "FastAPI": (
+            "It is a modern, high-performance Python web framework for building APIs quickly and efficiently, "
+            "with automatic data validation and built-in interactive documentation."
+        )
     }
